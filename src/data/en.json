@@ -1,0 +1,254 @@
+{
+  "navbar": [
+    { "id": "hero", "label": "Home" },
+    { "id": "skills", "label": "Skills" },
+    { "id": "projects", "label": "Projects" },
+    { "id": "experience", "label": "Experience" },
+    { "id": "education", "label": "Education" },
+    { "id": "additional", "label": "Additional" },
+    { "id": "about", "label": "About" }
+  ],
+  "hero": {
+    "name": "NATALIA KOZLOVSKA",
+    "role": "Frontend / React Developer",
+    "city": "Ukraine, Kryvyj Rih · Open to remote · +38 067 593 0593",
+    "subtitle": "I build modern web applications focused on UX, architecture and reliability.",
+    "buttons": {
+      "projects": "View Projects",
+      "download": "Download CV"
+    },
+
+    "contact": {
+      "title": "Contact Me",
+      "city": "Kryvyj Rih, Ukraine"
+    }
+  },
+  "about": {
+    "title": "About Me",
+    "quote": "An idea only has value when it works — that’s why I transform design into living digital products.",
+    "text": "I am a multidisciplinary designer and frontend developer with over 10 years of experience in interior design and 2D graphics. My background in 3D visualization allows me to think in space, structure, and color, while my frontend expertise transforms concepts into functional, responsive interfaces. I focus on clarity, aesthetics, and user-centered solutions, combining creativity with technical precision.",
+    "items": [
+      {
+        "title": "10+ Years",
+        "text": "Experience in Design & Visualization"
+      },
+      {
+        "title": "React / JavaScript",
+        "text": "Modern Frontend Development"
+      },
+      {
+        "title": "Color & Visual Composition",
+        "text": "Structure, Balance & Aesthetic Precision"
+      }
+    ]
+  },
+
+  "skills": {
+    "title": "Skills",
+    "items": [
+      {
+        "title": "Languages",
+        "items": ["JavaScript (ES6+), HTML5, CSS3, SCSS, Python (basic)"]
+      },
+      {
+        "title": "Frontend",
+        "items": ["React, Redux, Zustand, Bootstrap, Tailwind CSS, Vite"]
+      },
+      {
+        "title": "Backend",
+        "items": ["Node.js (basic), MongoDB, Firebase, WebSockets"]
+      },
+      {
+        "title": "DevOps & Tools",
+        "items": ["Git, GitHub, VS Code, Chrome DevTools, Docker"]
+      },
+
+      {
+        "title": "Architecture & Practices",
+        "items": [
+          "OOP, UML, Design Patterns, Responsive Design,Testing, Debugging"
+        ]
+      },
+      {
+        "title": "Design & 3D",
+        "items": ["3ds Max, CorelDRAW, Adobe Photoshop, ArchiCAD, Glass Eye"]
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "items": [
+      {
+        "role": "3D-Visualizer (freelance)",
+        "period": "2022 – Present",
+        "description": [
+          "Create photorealistic 3D interior visualizations and furniture models using 3ds Max"
+        ]
+      },
+      {
+        "role": "Frontend Developer (freelance)",
+        "period": "2023 – Present",
+        "description": [
+          "Design and develop responsive websites and web applications using React, JavaScript, Tailwind, Bootstrap and SCSS",
+          "Implement modern UI animations and optimize performance",
+          "Integrate Firebase for authentication and data management",
+          "Develop and deploy full-stack web applications using React, Node.js, Express and MongoDB",
+          "Manage hosting and deployment using Firebase Hosting and Render"
+        ]
+      },
+      {
+        "role": "3D-Visualizer / Graphic Designer",
+        "period": "2014 – 2022",
+        "description": "Interior visualization, furniture modeling, print materials: logos, banners"
+      },
+      {
+        "role": "Graphic Designer (freelance)",
+        "period": "2012 – 2014",
+        "description": "Interior design, polymer stained glass, print design"
+      },
+      {
+        "role": "Graphic Designer, Design-Glass LLC",
+        "period": "2007 – 2012",
+        "description": "Design and production of polymer stained glass, print materials"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "items": [
+      {
+        "title": "Data Leak Monitoring MVP",
+        "subtitle": "Private Security-Oriented MVP",
+        "description": "Full-stack security-focused MVP for monitoring personal data leaks, built with React 19 and Tailwind CSS on the frontend, and Python (FastAPI) with MongoDB on the backend. Implements secure authentication, structured database architecture, filtering and sorting logic, and REST API integration via Axios. Designed with a focus on data integrity, scalability, and user privacy.",
+        "stack": [
+          "React 19",
+          "Tailwind CSS",
+          "Python",
+          "FastAPI",
+          "MongoDB",
+          "Axios",
+          "Framer Motion",
+          "Radix UI",
+          "Lucide React",
+          "React Router",
+          "React Toastify",
+          "Luxon"
+        ],
+        "link": "https://leakguard-frontend.vercel.app"
+      },
+      {
+        "title": "Orders & Products",
+        "subtitle": "Real-Time WebSocket Application",
+        "description": "Full-stack real-time application built with React 18 and Vite, using Zustand for global state management and Socket.IO for WebSocket communication. The backend is powered by Node.js and Express, enabling live data synchronization, routing, animated UI transitions, and scalable server architecture.",
+        "stack": [
+          "React 18",
+          "Vite",
+          "Zustand",
+          "React Router",
+          "React Transition Group",
+          "Animate.css",
+          "Socket.IO",
+          "Node.js",
+          "Express",
+          "Tailwind CSS",
+          "React Helmet Async"
+        ],
+        "link": "https://orders-products-6jpa.onrender.com"
+      },
+      {
+        "title": "Artist Portfolio",
+        "subtitle": "Interactive Portfolio Website",
+        "description": "Responsive portfolio website built with React 18 and Vite, powered by Firebase for hosting, Firestore database for admin content management, and authentication. Features Framer Motion animations, React Router navigation, and dynamic UI components, combining performance, visual storytelling, and clean frontend architecture.",
+        "stack": [
+          "React 18",
+          "Vite",
+          "Firebase Hosting",
+          "Firebase Firestore",
+          "Firebase Auth",
+          "Framer Motion",
+          "React Router",
+          "React Helmet Async",
+          "React Type Animation",
+          "UUID"
+        ],
+        "link": "https://artist-portfolio-cz.web.app/"
+      },
+      {
+        "title": "Design studio site",
+        "subtitle": "Studio Portfolio Website",
+        "stack": [
+          "React 18",
+          "React Router",
+          "i18next",
+          "EmailJS",
+          "Bootstrap",
+          "Semantic UI",
+          "React Simple Image Viewer",
+          "Simple React Lightbox",
+          "Swiper",
+          "React Helmet Async",
+          "SweetAlert2"
+        ],
+        "description": "Modern studio website built with React 18 and React Router, featuring multilingual support (i18next), EmailJS contact integration, interactive galleries, and responsive UI components using Bootstrap and Semantic UI. Focused on brand presentation, usability, and structured frontend architecture.",
+        "link": "https://an-design-7e5aa.web.app/home"
+      }
+    ]
+  },
+  "education": {
+    "title": "Education & Training",
+    "items": [
+      {
+        "title": "Specialist’s Degree in Fine Arts and Drawing",
+        "subtitle": "Kryvyi Rih State Pedagogical University, Department of Fine Arts and Graphics",
+        "period": "1994 – 1999"
+      },
+      {
+        "title": "Recertification Course – JavaScript Web Application Programmer",
+        "subtitle": "ITnetwork s.r.o. – IT AKADEMIE, Prague (Certificate obtained)",
+        "period": "09/2022 – 11/2022"
+      },
+      {
+        "title": "Graphic Courses (Corel Draw, Adobe Photoshop, 3ds Max)",
+        "period": "May – June 2000"
+      },
+      {
+        "title": "Icon-Painting School",
+        "period": "1999 – 2002"
+      },
+      {
+        "title": "English Courses",
+        "period": "2006 – 2008, 2018 – 2020, Feb 2023 – 2025"
+      },
+      {
+        "title": "Training – Fundamentals of Business Planning",
+        "period": "11/2012 – 01/2013"
+      }
+    ]
+  },
+  "additional": {
+    "title": "Additional Information",
+    "languages": {
+      "title": "Languages",
+      "items": [
+        { "name": "English", "level": "B1" },
+        { "name": "Czech", "level": "A2" },
+        { "name": "Ukrainian", "level": "Native" },
+        { "name": "Russian", "level": "Fluent" },
+        { "name": "Polish", "level": "Spoken" }
+      ]
+    },
+    "references": {
+      "title": "References",
+      "items": [
+        {
+          "name": "3D Visualization Portfolio in Instagram @_an.design_",
+          "url": "https://instagram.com/_an.design_"
+        }
+      ]
+    },
+    "hobby": {
+      "title": "Hobby",
+      "items": ["Art", "Yoga", "Nature", "Animals", "Travel"]
+    }
+  }
+}
