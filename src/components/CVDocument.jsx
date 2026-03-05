@@ -214,6 +214,15 @@ export default function CVDocument({ data }) {
                   @nat_ka_art
                 </Link>
               </Text>
+              <Text style={styles.leftText}>
+                CV Website:{" "}
+                <Link
+                  src="https://cv-site-kappa-ashen.vercel.app"
+                  style={{ color: "#aba0df" }}
+                >
+                  Open
+                </Link>
+              </Text>
             </View>
 
             {/* SKILLS */}
@@ -318,14 +327,6 @@ export default function CVDocument({ data }) {
                       </Link>
                     )}
                   </View>
-                  {/*  {project.link && (
-                    <Link
-                      src={project.link}
-                      style={{ fontSize: 7, color: "#8B5CF6" }}
-                    >
-                      {project.link}
-                    </Link>
-                  )} */}
                 </View>
               ))}
             </View>
