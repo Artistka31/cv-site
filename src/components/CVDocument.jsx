@@ -299,14 +299,33 @@ export default function CVDocument({ data }) {
                       {project.stack.join(" • ")}
                     </Text>
                   )}
-                  {project.link && (
+                  <View style={{ flexDirection: "row", gap: 6 }}>
+                    {project.link && (
+                      <Link
+                        src={project.link}
+                        style={{ fontSize: 7, color: "#8B5CF6" }}
+                      >
+                        Live
+                      </Link>
+                    )}
+
+                    {project.demo && (
+                      <Link
+                        src={project.demo}
+                        style={{ fontSize: 7, color: "#8B5CF6" }}
+                      >
+                        Demo
+                      </Link>
+                    )}
+                  </View>
+                  {/*  {project.link && (
                     <Link
                       src={project.link}
                       style={{ fontSize: 7, color: "#8B5CF6" }}
                     >
                       {project.link}
                     </Link>
-                  )}
+                  )} */}
                 </View>
               ))}
             </View>
