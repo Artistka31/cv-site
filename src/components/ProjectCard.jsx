@@ -39,15 +39,26 @@ export default function ProjectCard({ project, index }) {
         </div>
       )}
 
-      {project.link && (
-        <a
-          href={project.link}
-          target="_blank"
-          className="inline-block mt-4 text-sm text-violet-400 hover:text-(--red)"
-        >
-          Live →
-        </a>
-      )}
+      <div className="flex flex-row mt-4 gap-4">
+        {project.link && (
+          <a
+            href={project.link}
+            target="_blank"
+            className="text-sm text-violet-400 hover:text-(--red)"
+          >
+            Live →
+          </a>
+        )}
+        {project.demo && (
+          <a
+            href={project.demo}
+            target="_blank"
+            className="text-sm text-violet-400 hover:text-violet-300"
+          >
+            Demo Video →
+          </a>
+        )}
+      </div>
     </Motion.div>
   );
 }

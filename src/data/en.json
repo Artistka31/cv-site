@@ -134,7 +134,8 @@
           "React Toastify",
           "Luxon"
         ],
-        "link": "https://leakguard-frontend.vercel.app"
+        "link": "https://leakguard-frontend.vercel.app",
+        "demo": "https://drive.google.com/file/d/1CWW7i8uy_u8oPbUF2m44x0gg9GdKQVot/view"
       },
       {
         "title": "Orders & Products",
